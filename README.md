@@ -35,3 +35,5 @@ npm run build      # output in dist/
 - Fonts (Manrope, Inter) load from Google Fonts.
 - The PDF viewer shows each PDF page as a high-resolution image rendered from your original file (works on every phone and browser). The original PDF is offered as an optional download.
 - No custom domain is assumed, so there's no sitemap or social preview image yet.
+
+- 
